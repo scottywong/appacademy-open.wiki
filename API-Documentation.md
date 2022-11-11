@@ -8,10 +8,58 @@
 * DELETE user session
 
 ### /user/enrollments
-* GET my enrollments
+* GET all of my enrollments
 
-### /user/task_progress
-* GET my task progresses
+```
+{
+"Enrollments" :
+    [
+        {
+            "id": 1,
+            "courseId": 1,
+            "userId": 1,
+            "created_on":  "2022-12-12", 
+            "last_update_on": "2022-12-12",
+            "Progress" :
+            {
+                "id": 1,
+                "enrollmentId": 1,
+                "assignmentId": 2,
+                "completion_status": 0,
+                "created_on":  "2022-12-12", 
+                "updated_on": "2022-12-12",
+
+            }
+        }
+    ]
+}
+
+```
+
+### /user/progress
+* GET all of my progresses
+
+```
+{
+   "My Progress" :
+   [
+        {
+            "id": 1,
+            "enrollmentId": 1,
+            "assignmentId": 1,
+            "completion_status": 1
+        },
+        {
+            "id": 2,
+            "enrollmentId": 1,
+            "assignmentId": 2,
+            "completion_status": 0
+        }
+    ]
+}
+```
+
+
 
 Response Code: 200
 
@@ -75,7 +123,7 @@ Require Authentication: TRUE
                 "id": 1,
                 "enrollmentId": 1,
                 "assignmentId": 2,
-                "completion_status": "Not Started",
+                "completion_status": 0,
                 "created_on":  "2022-12-12", 
                 "updated_on": "2022-12-12",
 
@@ -91,6 +139,7 @@ Require Authentication: TRUE
 * GET a specific course, ALL assignments, tasks, and enrollments
 
 Require Authentication: TRUE
+
 User Type: Admin
 
 Request Body:
@@ -154,6 +203,7 @@ Status Code: 200
 * GET a specific course, tasks, enrollments and progress for current user
 
 Require Authentication: TRUE
+
 User Type: Admin, Student
 
 Request Body:
@@ -162,7 +212,6 @@ N/A
 Response Body
 
 Status Code: 200
-
 
 ```
 {
@@ -207,6 +256,7 @@ Status Code: 200
 * PUT to update a specific course
 
 Require Authentication: TRUE
+
 User Type: Admin
 
 Request Body
@@ -219,6 +269,9 @@ Request Body
 
 Response Body
 
+Status Code: 200
+
+```
 {
     "id": 1,
     "userId": 1,
@@ -227,8 +280,9 @@ Response Body
     "created_on":  "2022-12-12", 
     "updated_on": "2022-12-12",
 }
+```
 
-Status Code: 200
+
 
 * DELETE a specific course
 
@@ -260,8 +314,10 @@ Request Body:
 N/A
 
 Response Body
+
 Status Code: 200
 
+```
 {
    "Progress" :
    [
@@ -279,6 +335,7 @@ Status Code: 200
         }
     ]
 }
+```
 
 ### /task/taskId/
 * GET a specific task
@@ -305,6 +362,7 @@ Response Body:
 * PUT to update a specific task
 
 Require Authentication: TRUE
+
 User Type: Admin
 
 Request Body
@@ -323,6 +381,7 @@ Request Body
 
 Response Body
 Status Code: 201
+
 ```
 {
     "id": 1,
@@ -337,41 +396,52 @@ Status Code: 201
 
 ### /progress/progressId/
 * PUT to update a specific progress
+
 Require Authentication: TRUE
+
 User Type: Admin, Student
 
 Request Body
-
+```
 {
     "completion_status": 1
 }
+```
 
 Response Body
 Status Code: 201
-
+```
 {
     "id": 1,
     "enrollmentId": 1,
     "assignmentId": 1,
     "completion_status": 1
 }
+```
 
 * POST a new progress
+
 Require Authentication: TRUE
+
 User Type: Admin, Student
 
 Request Body
+
+```
 {
     "enrollmentId": 1,
     "assignmentId": 1
 }
+```
 
 Response Body
 Status Code: 201
 
+```
 {
     "id": 1,
     "enrollmentId": 1,
     "assignmentId": 1,
     "completion_status": 1
 }
+```
