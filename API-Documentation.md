@@ -85,11 +85,10 @@ Require Authentication: TRUE
 }
 
 ```
-### /courses/courseId
 
 
 ### /courses/courseId/admin
-* GET a specific course, it's assignments, tasks, and enrollments
+* GET a specific course, ALL assignments, tasks, and enrollments
 
 Require Authentication: TRUE
 User Type: Admin
@@ -117,7 +116,7 @@ Status Code: 200
             "courseId": 1,
             "taskId": 1,
             "created_on":  "2022-12-12", 
-            "updated_on": "2022-12-12",
+            "updated_on": "2022-12-12"
 
         },
         {
@@ -125,7 +124,7 @@ Status Code: 200
             "courseId": 1,
             "taskId": 2,
             "created_on":  "2022-12-12", 
-            "updated_on": "2022-12-12",
+            "updated_on": "2022-12-12"
 
         },
     ],
@@ -136,8 +135,7 @@ Status Code: 200
             "userId": 1,
             "Task Detail": 'Blah',
             "created_on":  "2022-12-12", 
-            "updated_on": "2022-12-12",
-
+            "updated_on": "2022-12-12"
         }
     ],
     "Enrollments" :
@@ -182,7 +180,7 @@ Status Code: 200
             "userId": 1,
             "Task Detail": 'Blah',
             "created_on":  "2022-12-12", 
-            "updated_on": "2022-12-12",
+            "updated_on": "2022-12-12"
 
         }
     ],
@@ -205,7 +203,6 @@ Status Code: 200
     ]
 }
 ```
-
 
 * PUT to update a specific course
 
@@ -257,20 +254,124 @@ Status Code: 200
 
 ### /enrollments/enrollmentId/progress
 * GET all progress for a specific enrollment
+User Type: Admin
 
+Request Body:
+N/A
 
+Response Body
+Status Code: 200
+
+{
+   "Progress" :
+   [
+        {
+            "id": 1,
+            "enrollmentId": 1,
+            "assignmentId": 1,
+            "completion_status": 1
+        },
+        {
+            "id": 2,
+            "enrollmentId": 1,
+            "assignmentId": 2,
+            "completion_status": 0
+        }
+    ]
+}
 
 ### /task/taskId/
 * GET a specific task
+Require Authentication: TRUE
 
+User Type: Admin, Student
+
+Request Body:
+N/A
+
+Response Body:
+
+```
+{
+    "id": 1,
+    "userId": 1,
+    "Task Detail": 'Blah',
+    "created_on":  "2022-12-12", 
+    "updated_on": "2022-12-12"
+
+}
+```
 
 * PUT to update a specific task
 
+Require Authentication: TRUE
+User Type: Admin
+
+Request Body
+
+```
+{
+    "id": 1,
+    "userId": 1,
+    "Task Detail": 'Blah',
+    "created_on":  "2022-12-12", 
+    "updated_on": "2022-12-12"
+
+}
+```
 
 
-* DELETE a specific course
+Response Body
+Status Code: 201
+```
+{
+    "id": 1,
+    "userId": 1,
+    "Task Detail": 'Updated',
+    "created_on":  "2022-12-12", 
+    "updated_on": "2022-12-12"
+
+}
+```
+
 
 ### /progress/progressId/
 * PUT to update a specific progress
-* POST a new progress
+Require Authentication: TRUE
+User Type: Admin, Student
 
+Request Body
+
+{
+    "completion_status": 1
+}
+
+Response Body
+Status Code: 201
+
+{
+    "id": 1,
+    "enrollmentId": 1,
+    "assignmentId": 1,
+    "completion_status": 1
+}
+
+* POST a new progress
+Require Authentication: TRUE
+User Type: Admin, Student
+
+Request Body
+{
+    "enrollmentId": 1,
+    "assignmentId": 1
+}
+
+Response Body
+Status Code: 201
+
+{
+    "id": 1,
+    "enrollmentId": 1,
+    "assignmentId": 1,
+    "completion_status": 1
+}
