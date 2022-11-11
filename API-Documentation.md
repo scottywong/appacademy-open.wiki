@@ -61,14 +61,17 @@
 
 
 
-Response Code: 200
-
 
 ### /courses/
-* GET all courses
+GET all courses
+
+Require Authentication: TRUE
+User Type: Admin
+
+Response Code: 200
 
 ### /courses/courseId/getfull
-* GET a specific course's related course assignments, related enrollments, and task progresses
+GET a specific course's related course assignments, related enrollments, and task progresses
 
 Require Authentication: TRUE
 User Type: Admin
@@ -77,10 +80,7 @@ Request Body:
 N/A
 
 Response Body
-
 Status Code: 200
-
-Require Authentication: TRUE
 
 ```
 
@@ -136,7 +136,7 @@ Require Authentication: TRUE
 
 
 ### /courses/courseId/admin
-* GET a specific course, ALL assignments, tasks, and enrollments
+GET a specific course, ALL assignments, tasks, and enrollments
 
 Require Authentication: TRUE
 
@@ -200,7 +200,7 @@ Status Code: 200
 }
 ```
 ### /courses/courseId/
-* GET a specific course, tasks, enrollments and progress for current user
+GET a specific course, tasks, enrollments and progress for current user
 
 Require Authentication: TRUE
 
@@ -253,7 +253,7 @@ Status Code: 200
 }
 ```
 
-* PUT to update a specific course
+PUT to update a specific course
 
 Require Authentication: TRUE
 
@@ -268,7 +268,6 @@ Request Body
 ```
 
 Response Body
-
 Status Code: 200
 
 ```
@@ -283,8 +282,7 @@ Status Code: 200
 ```
 
 
-
-* DELETE a specific course
+### DELETE a specific course
 
 Require Authentication: TRUE
 
@@ -307,7 +305,7 @@ Status Code: 200
 
 ### /enrollments
 
-* GET all enrollments
+GET all enrollments
 
 Require Authentication: TRUE
 
@@ -339,7 +337,7 @@ User Type: Admin
 
 ```
 
-* POST a new enrollment
+POST a new enrollment
 
 Require Authentication: TRUE
 
@@ -457,9 +455,9 @@ Status Code: 201
 }
 ```
 
-
 ### /progress/progressId/
-* PUT to update a specific progress
+
+PUT to update a specific progress
 
 Require Authentication: TRUE
 
@@ -483,7 +481,7 @@ Status Code: 201
 }
 ```
 
-* POST a new progress
+POST a new progress
 
 Require Authentication: TRUE
 
