@@ -7,8 +7,11 @@
 ### /user/logout
 * DELETE user session
 
-### /user/questions
-* GET my questions
+### /user/enrollments
+* GET my enrollments
+
+### /user/task_progress
+* GET my task progresses
 
 Response Code: 200
 
