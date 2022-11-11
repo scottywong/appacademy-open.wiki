@@ -1,5 +1,3 @@
-# Welcome to the App Academy Open wiki!
-
 ## MVP LIST (App Academy Open)
 
 **1. Manage Courses**
