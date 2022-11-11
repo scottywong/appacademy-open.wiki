@@ -1,1 +1,1 @@
-![AppAcademyClone, Online Whiteboard for Visual Collaboration 2022-11-10 at 5 23 01 PM](https://user-images.githubusercontent.com/12021336/201240351-81b7ec0d-ea54-4335-bf0c-8cbd53c0015b.jpg)
+![AppAcademyClone, Online Whiteboard for Visual Collaboration 2022-11-10 at 5 23 35 PM](https://user-images.githubusercontent.com/12021336/201240433-1eb053d5-5e96-4480-aeb6-1cb84ab17073.jpg)
