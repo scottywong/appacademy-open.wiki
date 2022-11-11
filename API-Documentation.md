@@ -17,25 +17,29 @@ Response Code: 200
 
 
 ```
-{"Questions": 
-> > [{
-id: 1,
-userId: 1,
-title: "Sample Title",
-body: "Sample Body",
-created_on:  2022-12-12, 
-last_update_on: 2022-12-12
-},
 {
-id: 2,
-userId: 1,
-title: "Sample Title",
-body: "Sample Body",
-created_on:  2022-12-12, 
-last_update_on: 2022-12-12
-}
-]
-}
+    "Questions" :
+    [
+        {
+            "id": 1,
+            "userId": 1,
+            "username": "demo",
+            "title": "Sample Title",
+            "body": "Sample Body",
+            "created_on":  "2022-12-12", 
+            "last_update_on": "2022-12-12"
+        },
+        {
+            "id": 2,
+            "userId": 1,
+            "username": "demo",
+            "title": "Sample Title",
+            "body": "Sample Body",
+            "created_on":  "2022-12-12", 
+            "last_update_on": "2022-12-12"
+        }
+    ]
+}  
 ```
 
 
@@ -43,28 +47,23 @@ last_update_on: 2022-12-12
 ### /user/answers
 * GET my answers
 
-### /questions
-* GET all questions
-* POST a new question
+### /courses/courseId/getfull
+* GET a specific course's related course tasks, related enrollments, and task progresses
 
-### /questions/questionId
-* GET a specific question and it's associated answers, cumulative votes, and comments
-* PUT to update a specific question
-* DELETE a specific question
+### /courses/courseId/
+* GET a specific course, it's course assignments and enrollments
+* PUT to update a specific course
+* DELETE a specific course
 
-### /answers
-* POST a new answer
+### /enrollments/enrollmentId/progress
+* GET all progress for a specific enrollment
 
-### /answers/answerId
-* PUT to update a specific answer
-* DELETE a specific answer
+### /task/taskId/
+* GET a specific task
+* PUT to update a specific task
+* DELETE a specific course
 
-### /comments
-* POST a new comment
+### /progress/progressId/
+* PUT to update a specific progress
+* POST a new progress
 
-### /comments/commentId
-* PUT to update a specific comment
-* DELETE a specific comment
-
-### /answers/answerId/votes
-* POST a vote direction for a specific user on a specific answer
