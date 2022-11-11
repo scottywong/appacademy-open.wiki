@@ -305,9 +305,73 @@ Status Code: 200
 }
 ```
 
+### /enrollments
+
+* GET all enrollments
+
+Require Authentication: TRUE
+
+User Type: Admin
+
+```
+{
+"Enrollments" :
+    [
+        {
+            "id": 1,
+            "courseId": 1,
+            "userId": 1,
+            "created_on":  "2022-12-12", 
+            "last_update_on": "2022-12-12",
+            "Progress" :
+            {
+                "id": 1,
+                "enrollmentId": 1,
+                "assignmentId": 2,
+                "completion_status": 0,
+                "created_on":  "2022-12-12", 
+                "updated_on": "2022-12-12",
+
+            }
+        }
+    ]
+}
+
+```
+
+* POST a new enrollment
+
+Require Authentication: TRUE
+
+User Type: Admin, User
+
+Request Body:
+```
+
+{
+    "id": 1,
+    "userId": 1,
+}
+```
+
+Response Body
+Status Code: 201
+
+```
+
+{
+    "id": 1,
+    "courseId": 1,
+    "userId": 1,
+    "created_on":  "2022-12-12", 
+    "last_update_on": "2022-12-12"
+
+}
+```
 
 ### /enrollments/enrollmentId/progress
 * GET all progress for a specific enrollment
+
 User Type: Admin
 
 Request Body:
