@@ -1,14 +1,16 @@
+#  User
+
 ### /user/login
-* POST credentials for authentication
+POST credentials for authentication
 
 ### /user/signup
-* POST create new user
+POST create new user
 
 ### /user/logout
-* DELETE user session
+DELETE user session
 
 ### /user/enrollments
-* GET all of my enrollments
+GET all of my enrollments
 
 ```
 {
@@ -37,7 +39,7 @@
 ```
 
 ### /user/progress
-* GET all of my progresses
+GET all of my progresses
 
 ```
 {
@@ -60,7 +62,7 @@
 ```
 
 
-
+#  Courses
 
 ### /courses/
 GET all courses
@@ -302,6 +304,7 @@ Status Code: 200
     
 }
 ```
+#  Enrollments
 
 ### /enrollments
 
@@ -398,9 +401,10 @@ Status Code: 200
     ]
 }
 ```
+#  Tasks
 
-### /task/taskId/
-* GET a specific task
+### /tasks/taskId/
+GET a specific task
 Require Authentication: TRUE
 
 User Type: Admin, Student
@@ -421,7 +425,7 @@ Response Body:
 }
 ```
 
-* PUT to update a specific task
+PUT to update a specific task
 
 Require Authentication: TRUE
 
