@@ -1,16 +1,16 @@
 #  User
 
 ### /user/login
-POST credentials for authentication
+_POST credentials for authentication_
 
 ### /user/signup
-POST create new user
+_POST create new user
 
 ### /user/logout
-DELETE user session
+_DELETE user session
 
 ### /user/enrollments
-GET all of my enrollments
+_GET all of my enrollments
 
 ```
 {
@@ -39,7 +39,7 @@ GET all of my enrollments
 ```
 
 ### /user/progress
-GET all of my progresses
+_GET all of my progresses
 
 ```
 {
@@ -65,7 +65,7 @@ GET all of my progresses
 #  Courses
 
 ### /courses/
-GET all courses
+_GET all courses
 
 Require Authentication: TRUE
 User Type: Admin
@@ -73,7 +73,7 @@ User Type: Admin
 Response Code: 200
 
 ### /courses/courseId/getfull
-GET a specific course's related course assignments, related enrollments, and task progresses
+_GET a specific course's related course assignments, related enrollments, and task progresses
 
 Require Authentication: TRUE
 User Type: Admin
@@ -138,7 +138,7 @@ Status Code: 200
 
 
 ### /courses/courseId/admin
-GET a specific course, ALL assignments, tasks, and enrollments
+_GET a specific course, ALL assignments, tasks, and enrollments
 
 Require Authentication: TRUE
 
@@ -202,7 +202,7 @@ Status Code: 200
 }
 ```
 ### /courses/courseId/
-GET a specific course, tasks, enrollments and progress for current user
+_GET a specific course, tasks, enrollments and progress for current user
 
 Require Authentication: TRUE
 
@@ -255,7 +255,7 @@ Status Code: 200
 }
 ```
 
-PUT to update a specific course
+_PUT to update a specific course
 
 Require Authentication: TRUE
 
@@ -308,7 +308,7 @@ Status Code: 200
 
 ### /enrollments
 
-GET all enrollments
+_GET all enrollments
 
 Require Authentication: TRUE
 
@@ -340,7 +340,7 @@ User Type: Admin
 
 ```
 
-POST a new enrollment
+_POST a new enrollment
 
 Require Authentication: TRUE
 
@@ -371,7 +371,7 @@ Status Code: 201
 ```
 
 ### /enrollments/enrollmentId/progress
-* GET all progress for a specific enrollment
+_GET all progress for a specific enrollment
 
 User Type: Admin
 
@@ -404,7 +404,7 @@ Status Code: 200
 #  Tasks
 
 ### /tasks/taskId/
-GET a specific task
+_GET a specific task
 Require Authentication: TRUE
 
 User Type: Admin, Student
@@ -425,7 +425,7 @@ Response Body:
 }
 ```
 
-PUT to update a specific task
+_PUT to update a specific task
 
 Require Authentication: TRUE
 
@@ -461,7 +461,7 @@ Status Code: 201
 
 ### /progress/progressId/
 
-PUT to update a specific progress
+_PUT to update a specific progress
 
 Require Authentication: TRUE
 
