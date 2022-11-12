@@ -73,7 +73,7 @@ User Type: Admin
 Response Code: 200
 
 ### /courses/courseId/getfull
-_GET a specific course's related course assignments, related enrollments, and task progresses
+_GET a specific course's related course assignments, related enrollments, and task progresses_
 
 Require Authentication: TRUE
 User Type: Admin
