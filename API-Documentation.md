@@ -4,13 +4,13 @@
 _POST credentials for authentication_
 
 ### /user/signup
-_POST create new user
+_POST create new user_
 
 ### /user/logout
-_DELETE user session
+_DELETE user session_
 
 ### /user/enrollments
-_GET all of my enrollments
+_GET all of my enrollments_
 
 ```
 {
@@ -39,7 +39,7 @@ _GET all of my enrollments
 ```
 
 ### /user/progress
-_GET all of my progresses
+_GET all of my progresses_
 
 ```
 {
@@ -65,7 +65,7 @@ _GET all of my progresses
 #  Courses
 
 ### /courses/
-_GET all courses
+_GET all courses_
 
 Require Authentication: TRUE
 User Type: Admin
@@ -138,7 +138,7 @@ Status Code: 200
 
 
 ### /courses/courseId/admin
-_GET a specific course, ALL assignments, tasks, and enrollments
+_GET a specific course, ALL assignments, tasks, and enrollments_
 
 Require Authentication: TRUE
 
@@ -202,7 +202,7 @@ Status Code: 200
 }
 ```
 ### /courses/courseId/
-_GET a specific course, tasks, enrollments and progress for current user
+_GET a specific course, tasks, enrollments and progress for current user_
 
 Require Authentication: TRUE
 
@@ -255,7 +255,7 @@ Status Code: 200
 }
 ```
 
-_PUT to update a specific course
+_PUT to update a specific course_
 
 Require Authentication: TRUE
 
@@ -283,8 +283,7 @@ Status Code: 200
 }
 ```
 
-
-### DELETE a specific course
+_DELETE a specific course_
 
 Require Authentication: TRUE
 
@@ -308,7 +307,7 @@ Status Code: 200
 
 ### /enrollments
 
-_GET all enrollments
+_GET all enrollments_
 
 Require Authentication: TRUE
 
@@ -340,7 +339,7 @@ User Type: Admin
 
 ```
 
-_POST a new enrollment
+_POST a new enrollment_
 
 Require Authentication: TRUE
 
