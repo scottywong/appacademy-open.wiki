@@ -1,15 +1,15 @@
 #  User
 
-### /user/login
+### /users/login
 _POST credentials for authentication_
 
-### /user/signup
+### /users/signup
 _POST create new user_
 
-### /user/logout
+### /users/logout
 _DELETE user session_
 
-### /user/enrollments
+### /users/enrollments
 _GET all of my enrollments_
 
 ```
@@ -38,7 +38,7 @@ _GET all of my enrollments_
 
 ```
 
-### /user/progress
+### /users/progress
 _GET all of my progresses_
 
 ```
