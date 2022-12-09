@@ -25,11 +25,3 @@
 * As a Student, I automatically create a task progress record if it doesn't already exist
 * As a Student, I can update the completion status of my Task Progress by opening a task
 * As a Student, I can update the completion status of my Task Progress by completing a task
-
-**5. UpVote and DownVote Tasks** P1
-* Users can upvote or downvote any task
-* Users can see the cumulative vote count on each task
-
-**6. Search for Questions** P1
-* Users should see a search bar at the top of any page
-* Users should be able to search by question name or body
