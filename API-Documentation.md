@@ -34,14 +34,14 @@ _GET all of my progresses_
 _GET all courses_
 
 Require Authentication: TRUE
-Response Code: 200
-
 
 ### /courses/courseId/
 _GET a specific course, tasks, enrollments and progress for current user_
+
 Require Authentication: TRUE
 
 _POST to create a specific course_
+
 Require Authentication: TRUE
 User Type: Admin
 
@@ -57,12 +57,13 @@ User Type: Admin
 
 ### /courses/courseId/enrollments
 _GET all enrollments for a specific course_
+
 Require Authentication: TRUE
 
 ### /courses/courseId/assignements
 _GET all assignments for a specific course_
-Require Authentication: TRUE
 
+Require Authentication: TRUE
 
 
 #  Tasks
@@ -74,30 +75,40 @@ _POST to create a task
 
 
 ### /tasks/taskId/
-_GET a specific task
+GET a specific task
+
 Require Authentication: TRUE
 
 _POST to update a specific task
+
 Require Authentication: TRUE
+
 User Type: Admin
 
 _DELETE to create a task
+
 Require Authentication: TRUE
+
 User Type: Admin
 
 ### /tasks/taskId/assignments
 _GET all assignments associated to specific task
+
 Require Authentication: TRUE
 
 # Progresses
 
 ### /progresses/progressId/
 _POST to update a specific progress
+
 Require Authentication: TRUE
+
 User Type: Admin
 
 _DELETE to update a specific progress
+
 Require Authentication: TRUE
+
 User Type: Admin
 
 #  Enrollments
@@ -105,18 +116,25 @@ User Type: Admin
 ### /enrollments
 
 _GET all enrollments_
+
 Require Authentication: TRUE
+
 User Type: Admin
 
 
 _GET enrollments by id_
+
 Require Authentication: TRUE
+
 User Type: Admin
 
 _DELETE enrollment by id_
+
 Require Authentication: TRUE
+
 User Type: Admin
 
 ### /enrollments/list
 _POST new enrollments_
+
 Require Authentication: TRUE
