@@ -14,15 +14,9 @@ _Get User by Id session_
 
 Require Authentication: TRUE
 
-{
-  "email": "demo@aa.io", 
-  "id": 1, 
-  "profile": "Admin", 
-  "username": "Demo"
-}
-
 ### /users/enrollments
 _GET all of my enrollments_
+
 Require Authentication: TRUE
 
 ### /users/progresses
@@ -43,15 +37,20 @@ Require Authentication: TRUE
 _POST to create a specific course_
 
 Require Authentication: TRUE
+
 User Type: Admin
 
 _POST to update a specific course_
+
 Require Authentication: TRUE
+
 User Type: Admin
 
 
 _DELETE a specific course_
+
 Require Authentication: TRUE
+
 User Type: Admin
 
 
@@ -68,13 +67,16 @@ Require Authentication: TRUE
 
 #  Tasks
 ### /tasks/
+
 _GET all tasks
+
 Require Authentication: TRUE
 
 _POST to create a task
 
 
 ### /tasks/taskId/
+
 GET a specific task
 
 Require Authentication: TRUE
@@ -92,6 +94,7 @@ Require Authentication: TRUE
 User Type: Admin
 
 ### /tasks/taskId/assignments
+
 _GET all assignments associated to specific task
 
 Require Authentication: TRUE
