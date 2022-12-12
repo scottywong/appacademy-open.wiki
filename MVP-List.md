@@ -15,11 +15,9 @@
 **3. Manage Enrollment **
 * As a Learning Admin, I can view a list of all enrollments per course
 * As a Learning Admin, I can create an enrollment for any user to a course
-* As a Learning Admin, I can update a note about a student's enrollment for a course
 * As a Learning Admin, I can delete an enrollment for any user to a course
 
 **4. Task Progress**
-* As a learning Admin, I automatically create a task progress record if it doesn't already exist
 * As a Learning Admin, I can delete all tasks progress for each enrollment 
 * As a Student, I automatically create a task progress record if it doesn't already exist
 * As a Student, I can update the completion status of my Task Progress by completing a task
